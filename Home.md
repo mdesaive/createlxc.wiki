@@ -13,5 +13,9 @@ https://code.google.com/archive/p/python-lvm/downloads
     cd python-lvm
     sudo python3 setup.py install-0.1/
     
+or maybe
 
+https://github.com/xzased/lvm2py
+
+complains about not finding conversion & exception!
 
